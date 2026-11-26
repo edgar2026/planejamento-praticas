@@ -1,0 +1,1 @@
+import {BarChart3} from 'lucide-react';export default function Dashboard(){return <section className="placeholder"><BarChart3 size={48}/><h1>Dashboard em preparação</h1><p>Os indicadores serão definidos na etapa final, junto com as necessidades que surgirem durante o desenvolvimento.</p></section>}

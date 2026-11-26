@@ -1,0 +1,24 @@
+# Dependências
+node_modules
+
+# Build
+dist
+.vercel
+*.tsbuildinfo
+
+# Variáveis de ambiente locais
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.*.local
+!.env.example
+
+# Logs e arquivos de sistema
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.DS_Store
+Thumbs.db
